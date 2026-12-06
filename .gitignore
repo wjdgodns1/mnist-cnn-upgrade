@@ -1,0 +1,6 @@
+# MNIST 원본 데이터 (용량이 커서 제외 — 참고 저장소의 data 폴더를 복사해서 사용)
+data/
+__pycache__/
+*.pyc
+.venv/
+venv/
